@@ -8,23 +8,23 @@
     "ok": true,
     "trigger": "manual",
     "source": "manual",
-    "startedAt": "2026-12-22T11:14:56.528Z",
-    "finishedAt": "2026-12-22T11:15:28.140Z",
-    "elapsedMs": 31612,
-    "addedImages": 16,
+    "startedAt": "2026-12-22T12:14:22.126Z",
+    "finishedAt": "2026-12-22T12:14:38.275Z",
+    "elapsedMs": 16149,
+    "addedImages": 3,
     "movedCategories": 0,
-    "count": 89382,
-    "version": "mxylxq2y26u44x",
+    "count": 89385,
+    "version": "mxyo1ta14m6g1g",
     "chunks": 23,
     "hitRunLimit": false,
     "counts": {
       "COS": 36222,
-      "女头": 13606,
+      "女头": 13609,
       "写真壁纸": 31550,
       "原创实拍": 5522,
       "自拍·窈窕淑女": 2482
     },
     "error": ""
   },
-  "updatedAt": "2026-12-22T11:15:28.428Z"
+  "updatedAt": "2026-12-22T12:14:38.580Z"
 }
