@@ -1,7 +1,7 @@
 {
   "v": 1,
   "enabled": true,
-  "dailyTime": "23:57",
+  "dailyTime": "12:30",
   "timezone": "Asia/Shanghai",
   "lastScheduledSlot": "2026-12-22 12:30",
   "lastRun": {
@@ -26,5 +26,5 @@
     },
     "error": ""
   },
-  "updatedAt": "2026-12-22T08:49:36.196Z"
+  "updatedAt": "2026-12-22T08:49:44.132Z"
 }
