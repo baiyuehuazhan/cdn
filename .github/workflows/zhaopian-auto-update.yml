@@ -1,0 +1,40 @@
+name: zhaopian-auto-update
+
+# 花盏画廊的分钟级“外部时钟”：只负责调用 EdgeOne Cloud Function，
+# 由云端读 GitHub 上的 update-control.json 按北京时间判断是否到点。
+# 不抓图、不写仓库、不需要任何额外服务器；唯一密钥是仓库 Secret AUTO_UPDATE_SECRET。
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: zhaopian-auto-update
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping EdgeOne auto-update scheduler
+        env:
+          ZHAOPIAN_UPDATE_SECRET: ${{ secrets.AUTO_UPDATE_SECRET }}
+        run: |
+          set -euo pipefail
+          if [ -z "${ZHAOPIAN_UPDATE_SECRET:-}" ]; then
+            echo "missing repository secret AUTO_UPDATE_SECRET" >&2
+            exit 1
+          fi
+          payload="$(jq -nc --arg s "$ZHAOPIAN_UPDATE_SECRET" '{secret:$s, source:"github-actions"}')"
+          http="$(curl -sS --max-time 170 -o response.json -w '%{http_code}' \
+            -X POST 'https://zp.hzxq.asia/api/auto-update' \
+            -H 'Content-Type: application/json' \
+            --data-binary "$payload")"
+          echo "HTTP $http"
+          cat response.json
+          echo
+          test "$http" = "200"
+          jq -e '.ok == true' response.json >/dev/null
