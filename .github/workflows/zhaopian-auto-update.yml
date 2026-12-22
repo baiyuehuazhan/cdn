@@ -5,7 +5,8 @@ name: zhaopian-auto-update
 # 不抓图、不写仓库、不需要任何额外服务器；唯一密钥是仓库 Secret AUTO_UPDATE_SECRET。
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    # 每 5 分钟（UTC）：避开整点/整 5 分边界，降低 GitHub 调度排队延迟概率
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
   workflow_dispatch:
 
 permissions: {}
