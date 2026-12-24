@@ -3,28 +3,28 @@
   "enabled": true,
   "dailyTime": "12:30",
   "timezone": "Asia/Shanghai",
-  "lastScheduledSlot": "2026-12-23 12:30",
+  "lastScheduledSlot": "2026-12-24 12:30",
   "lastRun": {
     "ok": true,
-    "trigger": "manual",
-    "source": "manual",
-    "startedAt": "2026-12-24T02:09:35.642Z",
-    "finishedAt": "2026-12-24T02:10:04.779Z",
-    "elapsedMs": 29137,
-    "addedImages": 25,
+    "trigger": "scheduled",
+    "source": "scheduled",
+    "startedAt": "2026-12-24T04:30:04.092Z",
+    "finishedAt": "2026-12-24T04:30:23.459Z",
+    "elapsedMs": 19367,
+    "addedImages": 13,
     "movedCategories": 0,
-    "count": 89473,
-    "version": "my0xc1ov2p335m",
+    "count": 89486,
+    "version": "my12chno415e3c",
     "chunks": 23,
     "hitRunLimit": false,
     "counts": {
-      "COS": 36249,
+      "COS": 36258,
       "女头": 13624,
       "写真壁纸": 31577,
-      "原创实拍": 5528,
+      "原创实拍": 5532,
       "自拍·窈窕淑女": 2495
     },
     "error": ""
   },
-  "updatedAt": "2026-12-24T02:10:05.093Z"
+  "updatedAt": "2026-12-24T04:30:23.764Z"
 }
